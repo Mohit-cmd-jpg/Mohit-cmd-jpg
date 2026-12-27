@@ -59,7 +59,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Mohit-cmd-jpg/University-Placement-Management-System">
-        <img src="https://github.com/Mohit-cmd-jpg/University-Placement-Management-System/raw/main/docs/assets/screenshots/Frontpage.png" width="100%" alt="University-Placement-Management-System" style="border-radius: 8px; margin-bottom: 5px;"/>
+        <img src="https://opengraph.githubassets.com/1/Mohit-cmd-jpg/University-Placement-Management-System" width="100%" alt="University-Placement-Management-System" style="border-radius: 8px; margin-bottom: 5px;"/>
       </a>
       <h3 style="margin: 0;"><a href="https://github.com/Mohit-cmd-jpg/University-Placement-Management-System">University-Placement-Management-System</a></h3>
       <p style="margin-top: 5px;"><i>The placement process in many universities is still manual, using spreadsheets, emails, and WhatsApp groups. Because of this, it becomes difficult to manage student data, track eligibility, schedule interviews, and share updates, so there is a need for a centralized digital placement portal.</i></p>
